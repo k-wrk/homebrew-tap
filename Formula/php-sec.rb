@@ -1,8 +1,8 @@
 class PhpSec < Formula
   desc "PHP/PHP-FPM and Nginx Security Audit and Automated Remediation CLI"
   homepage ""
-  url "https://github.com/k-wrk/php-sec/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "8bae83293999e57958c1f43a4afe16be9ea7502506dfbaa23e24c6c9eb69a3bf"
+  url "https://github.com/k-wrk/php-sec/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "2d04ab7ce56d9b3255dfd18689274cd01c37ec189b888a68972a2fd3d7ec95eb"
   license "PolyForm-Noncommercial-1.0.0"
 
 
