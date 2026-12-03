@@ -12,6 +12,6 @@ class Konvey < Formula
   end
 
   test do
-    assert_match "konvey", shell_output("#{bin}/konvey")
+    assert_match "konvey", shell_output("#{bin}/konvey --help")
   end
 end
