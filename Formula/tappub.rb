@@ -1,8 +1,8 @@
 class Tappub < Formula
   desc "Agnostic CLI to publish and update Homebrew Tap formulas automatically"
   homepage "https://github.com/k-wrk/tappub"
-  url "https://github.com/k-wrk/tappub/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "86378de9031e41dfc9ab5382950da6ee607a10475eef6c8858678a15c64bc2a1"
+  url "https://github.com/k-wrk/tappub/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "678899afd60e2b4b0b74f81b04d76b62b2b5f86f76b2afa4743d498be3d89cd3"
   license "GPL-3.0-or-later"
 
   depends_on "rust" => :build
