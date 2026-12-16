@@ -2,7 +2,7 @@ class Faxina < Formula
   desc "TUI for safe project cleanup (verified git push + system trash)"
   homepage "https://github.com/k-wrk/faxina"
   url "https://github.com/k-wrk/faxina/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "28ca9f43bb90b82981ac4900daee349138f5284c6a75f9dd11e8945d83722b9d"
+  sha256 "d1fae7ff0ae7dc8758d4c97ef97d376d50d552db695ada5c413548f2d81a78e6"
   license "MIT"
 
   depends_on "rust" => :build
