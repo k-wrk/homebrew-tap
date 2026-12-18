@@ -2,7 +2,7 @@ class Vortexmq < Formula
   desc "Self-hosted HTTP Push Task Queue & Cron Scheduler"
   homepage "https://github.com/k-wrk/VortexMQ"
   url "https://github.com/k-wrk/VortexMQ/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "d797bd25004b4e56cf09d6649f4f1310e8b0216a9ad8f36e3d17183811bd44c8"
+  sha256 "663fc57fbbfd4c0dd8932c3fbb0307a5a501e876590f472aad0863b03691a7de"
   license "Apache-2.0"
 
 
