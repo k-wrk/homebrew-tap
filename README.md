@@ -28,6 +28,7 @@ brew install --formula k-wrk/tap/<formula>
 | **[`php-sec`](https://github.com/k-wrk/php-sec)** | `0.2.0` | PHP/PHP-FPM and Nginx Security Audit and Automated Remediation CLI | `brew install --formula k-wrk/tap/php-sec` |
 | **[`sub-llama`](https://github.com/k-wrk/Sub-LLama)** | `1.0.0` | Local subtitle translator and video muxer using CTranslate2 | `brew install --formula k-wrk/tap/sub-llama` |
 | **[`tappub`](https://github.com/k-wrk/tappub)** | `1.1.0` | Agnostic CLI to publish and update Homebrew Tap formulas automatically | `brew install --formula k-wrk/tap/tappub` |
+| **[`vortexmq`](https://github.com/k-wrk/VortexMQ)** | `1.0.1` | Self-hosted HTTP Push Task Queue & Cron Scheduler | `brew install --formula k-wrk/tap/vortexmq` |
 
 ## Updating Formulas
 
@@ -40,6 +41,7 @@ brew upgrade k-wrk/tap/faxina
 brew upgrade k-wrk/tap/php-sec
 brew upgrade k-wrk/tap/sub-llama
 brew upgrade k-wrk/tap/tappub
+brew upgrade k-wrk/tap/vortexmq
 ```
 <!-- tappub:formulas:end -->
 
